@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Tuah Melayu – Booking Lapangan Futsal & Mini Soccer</title>
+<meta name="claude:search" content="Landing page Tuah Melayu, tempat sewa lapangan futsal dan mini soccer. Pengunjung memilih lapangan, tanggal, dan jam kosong, lalu mengirim pesanan lewat WhatsApp. Tampilan biru lapangan futsal dengan garis putih. Mirip situs booking lapangan olahraga.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <svg class="pitch" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3">
+    <rect x="40" y="40" width="720" height="420"/>
+    <line x1="400" y1="40" x2="400" y2="460"/>
+    <circle cx="400" cy="250" r="64"/>
+    <path d="M40 150h90v200H40M760 150h-90v200h90"/>
+    <circle cx="400" cy="250" r="5" fill="#fff"/>
+  </svg>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="logo" href="#top">Tuah Melayu</a>
+      <a class="cta" href="#lapangan">Lihat lapangan</a>
+    </nav>
+    <div class="hero-grid" id="top">
+      <div>
+        <h1>Pilih jam. Kunci lapangan. Main.</h1>
+        <p class="lead">Booking lapangan futsal dan mini soccer tanpa telepon berulang. Lihat jam kosong, pilih, kirim lewat WhatsApp.</p>
+        <a class="btn" href="#booking">Booking sekarang</a>
+        <div class="facts">
+          <div><b>3</b>lapangan</div>
+          <div><b>08.00–24.00</b>buka tiap hari</div>
+          <div><b>Rp130rb</b>mulai per jam</div>
+        </div>
+      </div>
+
+      <form class="book" id="booking" onsubmit="return false" aria-labelledby="bk">
+        <h2 id="bk">Booking lapangan</h2>
+        <label for="fld">Lapangan</label>
+        <select id="fld"></select>
+        <label for="tgl">Tanggal main</label>
+        <input type="date" id="tgl">
+        <span class="lbl" id="jamlbl">Jam main (pilih satu atau lebih)</span>
+        <div class="slots" id="slots" role="group" aria-labelledby="jamlbl"></div>
+        <p class="hint">Jam yang dicoret sudah dipesan.</p>
+        <label for="nama">Nama pemesan</label>
+        <input type="text" id="nama" placeholder="Nama kamu atau nama tim" autocomplete="name">
+        <div class="sum"><span id="ringkas">Belum ada jam dipilih</span><strong id="total">Rp0</strong></div>
+        <a class="btn" id="kirim" href="#" target="_blank" rel="noopener" aria-disabled="true">Kirim booking via WhatsApp</a>
+        <p class="hint" id="info">Pilih tanggal, jam, dan isi nama dulu.</p>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="lapangan">
+  <div class="wrap">
+    <h2 class="t">Tiga lapangan, tiga gaya main</h2>
+    <p class="sub">Dari futsal cepat di vinyl sampai mini soccer 7 lawan 7 di rumput sintetis.</p>
+    <div class="fields">
+      <article class="field">
+        <svg viewBox="0 0 400 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="140" fill="#1747c9"/><g stroke="#fff" stroke-width="3" fill="none" opacity=".8"><rect x="20" y="14" width="360" height="112"/><line x1="200" y1="14" x2="200" y2="126"/><circle cx="200" cy="70" r="26"/></g></svg>
+        <div><h3>Futsal A</h3><p>Vinyl standar kompetisi, tribun kecil, lampu terang. Untuk 5 lawan 5.</p><span class="price">Rp150.000 / jam</span></div>
+      </article>
+      <article class="field">
+        <svg viewBox="0 0 400 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="140" fill="#0e2f8f"/><g stroke="#fff" stroke-width="3" fill="none" opacity=".8"><rect x="20" y="14" width="360" height="112"/><line x1="200" y1="14" x2="200" y2="126"/><circle cx="200" cy="70" r="26"/></g></svg>
+        <div><h3>Futsal B</h3><p>Ukuran sama, harga lebih hemat. Pas untuk latihan rutin atau fun game.</p><span class="price">Rp130.000 / jam</span></div>
+      </article>
+      <article class="field">
+        <svg viewBox="0 0 400 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="140" fill="#12805c"/><g stroke="#fff" stroke-width="3" fill="none" opacity=".8"><rect x="20" y="14" width="360" height="112"/><line x1="200" y1="14" x2="200" y2="126"/><circle cx="200" cy="70" r="26"/></g></svg>
+        <div><h3>Mini soccer</h3><p>Rumput sintetis, gawang besar, muat 7 lawan 7. Cocok untuk turnamen antarkantor.</p><span class="price">Rp350.000 / jam</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="harga">
+  <div class="wrap">
+    <h2 class="t">Harga per jam</h2>
+    <p class="sub">Setelah pukul 18.00 harga malam berlaku karena lampu dan permintaan lebih tinggi.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Lapangan</th><th>Siang (08–17)</th><th>Malam (18–23)</th><th>Pemain</th></tr></thead>
+        <tbody>
+          <tr><td>Futsal A</td><td>Rp150.000</td><td>Rp200.000</td><td>5 lawan 5</td></tr>
+          <tr><td>Futsal B</td><td>Rp130.000</td><td>Rp170.000</td><td>5 lawan 5</td></tr>
+          <tr><td>Mini soccer</td><td>Rp350.000</td><td>Rp450.000</td><td>7 lawan 7</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="t">Yang kamu dapat</h2>
+    <p class="sub">Semua sudah termasuk di harga sewa.</p>
+    <ul class="perks">
+      <li>Bola pertandingan, rompi dua warna</li>
+      <li>Ruang ganti dan kamar mandi bersih</li>
+      <li>Parkir motor dan mobil</li>
+      <li>Kantin dan air minum dingin</li>
+      <li>Lampu sorot untuk main malam</li>
+      <li>Wasit bisa dipesan terpisah</li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2 class="t">Pertanyaan umum</h2>
+    <details><summary>Bagaimana cara booking?</summary><p>Pilih lapangan, tanggal, dan jam di form. Tekan kirim, lalu WhatsApp terbuka dengan pesan siap kirim. Booking sah setelah admin membalas.</p></details>
+    <details><summary>Apakah perlu bayar DP?</summary><p>Ya, DP 50% dari total sewa. Sisanya dibayar sebelum main.</p></details>
+    <details><summary>Bisa ganti jadwal?</summary><p>Bisa, asal diberi kabar minimal 24 jam sebelum jam main.</p></details>
+    <details><summary>Kalau hujan bagaimana?</summary><p>Futsal A dan B beratap, jadi tetap main. Mini soccer bisa dijadwal ulang tanpa biaya jika hujan deras.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Siap tendang?</h2>
+    <p>Tanya jadwal langsung ke admin: <a href="https://wa.me/6285761724594" target="_blank" rel="noopener">0857-6172-4594</a></p>
+    <p>Buka setiap hari 08.00–24.00 · Tuah Melayu</p>
+  </div>
+</footer>
+
+<script>
+const FIELDS = {
+  futsalA: {nama:"Futsal A", siang:150000, malam:200000},
+  futsalB: {nama:"Futsal B", siang:130000, malam:170000},
+  mini:    {nama:"Mini soccer", siang:350000, malam:450000}
+};
+const WA = "6285761724594";
+const HOURS = []; for (let h = 8; h <= 23; h++) HOURS.push(h);
+const $ = id => document.getElementById(id);
+const rp = n => "Rp" + n.toLocaleString("id-ID");
+const pad = h => String(h).padStart(2, "0") + ".00";
+let picked = new Set();
+
+for (const k in FIELDS) { const o = document.createElement("option"); o.value = k; o.textContent = FIELDS[k].nama; $("fld").appendChild(o); }
+const today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+$("tgl").value = $("tgl").min = today.toISOString().slice(0, 10);
+
+function isTaken(date, field, h) {
+  let s = 0; const str = date + field + h;
+  for (let i = 0; i < str.length; i++) s = (s * 31 + str.charCodeAt(i)) >>> 0;
+  return s % 100 < 28;
+}
+
+function renderSlots() {
+  picked = new Set();
+  const box = $("slots"); box.innerHTML = "";
+  HOURS.forEach(h => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "slot"; b.textContent = pad(h);
+    b.setAttribute("aria-pressed", "false");
+    if (isTaken($("tgl").value, $("fld").value, h)) { b.disabled = true; b.title = "Sudah dipesan"; }
+    b.onclick = () => {
+      const on = !picked.has(h);
+      on ? picked.add(h) : picked.delete(h);
+      b.setAttribute("aria-pressed", String(on));
+      update();
+    };
+    box.appendChild(b);
+  });
+  update();
+}
+
+function update() {
+  const f = FIELDS[$("fld").value];
+  const hrs = [...picked].sort((a, b) => a - b);
+  const total = hrs.reduce((t, h) => t + (h >= 18 ? f.malam : f.siang), 0);
+  $("total").textContent = rp(total);
+  $("ringkas").textContent = hrs.length ? hrs.length + " jam dipilih" : "Belum ada jam dipilih";
+  const nama = $("nama").value.trim();
+  const ready = hrs.length && nama && $("tgl").value;
+  const a = $("kirim");
+  a.setAttribute("aria-disabled", ready ? "false" : "true");
+  $("info").textContent = ready ? "Siap dikirim. Admin akan membalas untuk konfirmasi dan DP." : "Pilih tanggal, jam, dan isi nama dulu.";
+  if (ready) {
+    const tgl = new Date($("tgl").value + "T00:00").toLocaleDateString("id-ID", {weekday:"long", day:"numeric", month:"long", year:"numeric"});
+    const jam = hrs.map(h => pad(h)).join(", ");
+    const msg = `Halo Tuah Melayu, saya ${nama} mau booking ${f.nama} pada ${tgl}, jam ${jam}. Total ${rp(total)}. Apakah masih tersedia?`;
+    a.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
+  } else a.href = "#booking";
+}
+
+$("fld").onchange = renderSlots;
+$("tgl").onchange = renderSlots;
+$("nama").oninput = update;
+$("kirim").addEventListener("click", e => { if ($("kirim").getAttribute("aria-disabled") === "true") e.preventDefault(); });
+renderSlots();
+</script>
+</body>
+</html>
